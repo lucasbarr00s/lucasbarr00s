@@ -3,6 +3,7 @@
 
 # 🧑🏻‍💻 About Me:
 🤓 I'm currently studying Software Engineering at University of Brasilia
+
 🧑🏻‍🔬 I like to learn about: Computer Science, Web Development and Artificial Intelligence
 
 ## 🌐 Socials:
