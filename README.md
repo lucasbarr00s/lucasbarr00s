@@ -13,6 +13,5 @@
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
 ---
 [![](https://visitcount.itsvg.in/api?id=lucasbarr00s&icon=0&color=0)](https://visitcount.itsvg.in)
