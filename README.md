@@ -4,7 +4,7 @@
 # 🧑🏻‍💻 About Me:
 🤓 I'm currently studying Software Engineering at University of Brasilia
 
-🧑🏻‍🔬 I like to learn about: Computer Science, Web Development and Artificial Intelligence
+🧑🏻‍🔬 I like to learn about: Low Level, Web Development and Artificial Intelligence
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasviniciuscampos/) 
